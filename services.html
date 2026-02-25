@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — MintexCare</title>
+  <meta name="description" content="Browse all MintexCare home care services including personal care, skilled nursing, therapy, companionship, and more." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-mark"><img src="logo.png" alt="MintexCare Logo"/></div>
+        <span class="logo-name"><span class="mintex">Mintex</span><span class="care">Care</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="theme-btn" id="themeBtn" title="Toggle dark/light mode"></button>
+        <a href="contact.html" class="btn btn-primary">Book Service</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="contact.html" class="btn btn-primary">Book Service</a>
+  </div>
+
+  <!-- ═══ PAGE HERO ═══ -->
+  <div class="page-hero">
+    <div class="container">
+      <span class="tag">What We Offer</span>
+      <h1 class="heading-lg">Our Services</h1>
+      <p class="body-lg">Tailored home care programs designed around your unique needs.</p>
+    </div>
+  </div>
+
+  <!-- ═══ HOME CARE SERVICES — 15 cards, clean 3x5 grid ═══ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center" style="max-width:580px;margin:0 auto 52px;">
+        <span class="tag">Home Care</span>
+        <h2 class="heading-lg" style="margin-bottom:16px;">Home Care Services</h2>
+        <p class="body-lg">Get our home care services, which are created to improve your general health and well-being.</p>
+      </div>
+
+      <div class="services-hero-grid">
+
+        <!-- 1 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <img src="images/pngtree-nursing-and-caregiver-png-image_13373251.png" alt="Hourly Companion" style="width:100%; height:100%; object-fit:contain; position:absolute; top:0; left:0; background:#eef5fb;"/>
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Hourly Companion</h3>
+            <p class="body-sm">Flexible hourly companion care for individuals who need part-time assistance or social engagement throughout the day.</p>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Live-in Companion</h3>
+            <p class="body-sm">Around-the-clock companion care with a dedicated caregiver residing in the home for continuous, reliable support.</p>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Post-Surgery Care</h3>
+            <p class="body-sm">Specialized recovery support following surgical procedures to ensure a safe, comfortable, and smooth healing process.</p>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Rehab Support</h3>
+            <p class="body-sm">Encouragement and assistance throughout physical, occupational, or speech rehabilitation programs for faster recovery.</p>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Facility Care</h3>
+            <p class="body-sm">Professional care services provided within assisted living or skilled nursing facilities for those in long-term settings.</p>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="23" y1="11" x2="17" y2="11"/><line x1="20" y1="8" x2="20" y2="14"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Family Respite</h3>
+            <p class="body-sm">Temporary relief for family caregivers, ensuring loved ones remain safe, comfortable, and well-cared for.</p>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c1.85 0 3.57.56 5 1.52"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Skilled Nursing</h3>
+            <p class="body-sm">Licensed nursing care including wound management, medication administration, and ongoing health monitoring.</p>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Personal Care</h3>
+            <p class="body-sm">Assistance with bathing, grooming, dressing, and other essential personal hygiene activities to maintain dignity.</p>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Errand Support</h3>
+            <p class="body-sm">Help with grocery shopping, pharmacy runs, and other daily errands to maintain independence and quality of life.</p>
+          </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Appointment Scheduling</h3>
+            <p class="body-sm">Coordination and transportation assistance for medical appointments and other scheduled visits.</p>
+          </div>
+        </div>
+
+        <!-- 11 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Companionship</h3>
+            <p class="body-sm">Meaningful social interaction and emotional support to combat isolation and promote overall mental well-being.</p>
+          </div>
+        </div>
+
+        <!-- 12 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Respite Care</h3>
+            <p class="body-sm">Short-term relief care giving primary caregivers a needed break while maintaining the highest quality of support.</p>
+          </div>
+        </div>
+
+        <!-- 13 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Medication Reminders</h3>
+            <p class="body-sm">Timely reminders and careful monitoring to ensure medications are taken correctly and on schedule every day.</p>
+          </div>
+        </div>
+
+        <!-- 14 — MERGED: Housekeeping & Laundry -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Housekeeping &amp; Laundry</h3>
+            <p class="body-sm">Light cleaning, tidying, and organization plus full laundry assistance — washing, folding, and putting away clothing and linens.</p>
+          </div>
+        </div>
+
+        <!-- 15 -->
+        <div class="service-card animate-up">
+          <div class="service-card-img" style="position:relative;">
+            <div class="service-card-icon-wrap">
+              <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+            </div>
+          </div>
+          <div class="service-card-body" style="padding-top:32px;">
+            <h3>Meal Preparation</h3>
+            <p class="body-sm">Nutritious meal planning and cooking tailored to dietary needs, preferences, and medical restrictions.</p>
+          </div>
+        </div>
+
+      </div><!-- end .services-hero-grid -->
+    </div>
+  </section>
+
+  <!-- ═══ SNF SERVICES ═══ -->
+  <section class="section snf-section">
+    <div class="container">
+      <div class="snf-intro">
+        <span class="tag">Skilled Nursing</span>
+        <h2 class="heading-lg" style="margin-bottom:16px;">Skilled Nursing Facilities Services</h2>
+        <p class="body-lg">The goal of every skilled nursing facility is to support patients in a healthy, speedy recovery and help them achieve maximum independence and quality of life.</p>
+      </div>
+      <div class="snf-grid">
+
+        <div class="snf-card animate-up">
+          <div class="icon-circle-sm">
+            <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div><h3>Custodial Care</h3><p class="body-sm">Ongoing non-medical support for patients requiring long-term assistance with daily activities in a facility setting.</p></div>
+        </div>
+
+        <div class="snf-card animate-up">
+          <div class="icon-circle-sm">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div><h3>Wound Care</h3><p class="body-sm">Expert wound assessment, dressing changes, and infection prevention protocols for optimal and safe healing.</p></div>
+        </div>
+
+        <div class="snf-card animate-up">
+          <div class="icon-circle-sm">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <div><h3>Post-Stroke Recovery</h3><p class="body-sm">Comprehensive rehabilitation and daily support to restore function and independence following a stroke.</p></div>
+        </div>
+
+        <div class="snf-card animate-up">
+          <div class="icon-circle-sm">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M6.5 8a2 2 0 0 0-1.905 1.46L3 14l1.5 1 1-3v9h2v-5h1v5h2V12l1 3 1.5-1-1.595-4.54A2 2 0 0 0 9.5 8z"/></svg>
+          </div>
+          <div><h3>Physical Therapy</h3><p class="body-sm">Targeted exercises and therapeutic techniques to restore mobility, strength, and overall physical function.</p></div>
+        </div>
+
+        <div class="snf-card animate-up">
+          <div class="icon-circle-sm">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div><h3>Speech Therapy</h3><p class="body-sm">Specialized therapy to improve communication, swallowing ability, and cognitive language processing skills.</p></div>
+        </div>
+
+        <div class="snf-card animate-up">
+          <div class="icon-circle-sm">
+            <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><line x1="6" y1="12" x2="18" y2="12"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+          </div>
+          <div><h3>Occupational Therapy</h3><p class="body-sm">Support to regain independence in everyday activities through adaptive techniques, tools, and personalized strategies.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section class="section-sm" style="background:var(--bg);text-align:center;">
+    <div class="container">
+      <span class="tag">Get Started</span>
+      <h2 class="heading-lg" style="margin-bottom:16px;">Ready to Begin Your Care Journey?</h2>
+      <p class="body-lg" style="max-width:480px;margin:0 auto 28px;">Contact our team today and we'll create a personalized care plan for you or your loved one.</p>
+      <a href="contact.html" class="btn btn-primary">
+        Contact Us Today
+        <svg viewBox="0 0 24 24" width="16" height="16" stroke="white" fill="none" stroke-width="2.5" stroke-linecap="round">
+          <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══ NEWSLETTER ═══ -->
+  <div class="newsletter-section">
+    <div class="container">
+      <span class="tag">Subscribe</span>
+      <h2 class="heading-md">Stay Updated</h2>
+      <p class="body-lg">Sign up to hear from us about specials, sales, and events.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-name-footer">
+            <div class="logo-mark" style="width:34px;height:34px;border-radius:8px;overflow:hidden;flex-shrink:0;">
+              <img src="logo.png" alt="MintexCare" style="width:100%;height:100%;object-fit:contain;"/>
+            </div><span class="mintex">Mintex</span><span class="care">Care</span>
+          </div>
+          <p>High-quality home care that comes to you. Serving Edison, NJ and surrounding areas with compassionate, personalized service.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#">2163 Oak Tree Rd, Suite #204</a></li>
+            <li><a href="#">Edison, NJ 08820</a></li>
+            <li><a href="tel:7322685112">732-268-5112</a></li>
+            <li><a href="#">Fax: 732-515-9939</a></li>
+            <li><a href="mailto:info@mintexcare.com">info@mintexcare.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Mintex Care. All Rights Reserved.</p>
+        <a href="https://www.mintexcare.com" target="_blank">www.mintexcare.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" title="Back to top">
+    <svg viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
